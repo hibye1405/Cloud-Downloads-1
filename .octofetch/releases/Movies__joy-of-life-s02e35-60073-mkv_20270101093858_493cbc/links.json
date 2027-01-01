@@ -1,0 +1,19 @@
+{
+  "destination": "release",
+  "tag": "co-releases-v1-9056",
+  "folder": "Movies__joy-of-life-s02e35-60073-mkv_20270101093858_493cbc",
+  "base_name": "Movies__joy-of-life-s02e35-60073-mkv_20270101093858_493cbc.mkv",
+  "is_split": false,
+  "part_count": 1,
+  "release_url": "https://github.com/hibye1405/Cloud-Downloads-1/releases/tag/co-releases-v1-9056",
+  "files": [
+    {
+      "name": "Movies__joy-of-life-s02e35-60073-mkv_20270101093858_493cbc.mkv",
+      "url": "https://github.com/hibye1405/Cloud-Downloads-1/releases/download/co-releases-v1-9056/Movies__joy-of-life-s02e35-60073-mkv_20270101093858_493cbc.mkv",
+      "api_url": "https://api.github.com/repos/hibye1405/Cloud-Downloads-1/releases/assets/982945513",
+      "id": 982945513,
+      "size": 94053319,
+      "download_count": 0
+    }
+  ]
+}
